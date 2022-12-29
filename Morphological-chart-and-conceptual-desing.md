@@ -11,21 +11,18 @@
 |8.|On-of system|
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 3.2 MORPHOLOGICAL CHART
 |SL NO|SUBFUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|-----------|------|------|------|------|
-|1.|Accept the cion |slot![image](https://user-images.githubusercontent.com/120377654/209919130-c72522e5-2258-4c1d-b780-7726c5e3d144.png)|
-|2.|Detect the coin|ultra sonic sensors![image](https://user-images.githubusercontent.com/120377654/209919548-045e483f-95b1-486a-86a9-9ecc2f7f4b1f.png)
+|1.|Movement|Hinges![image](https://user-images.githubusercontent.com/120377654/209952516-6dac0cfd-114d-419a-989e-19f4bc8a3700.png)|Chain drive![image](https://user-images.githubusercontent.com/120377654/209953208-a98677fb-ed76-4e5e-aaa0-e5ca3c308a25.png)|Ball screw![image](https://user-images.githubusercontent.com/120377654/209953499-73b579f9-e461-4d11-b229-e86519fdf69e.png)|Gear![image](https://user-images.githubusercontent.com/120377654/209954808-7166c691-5d00-47fa-9026-4dec054d8bb7.png)
+|2.|Drive carry|Stepper motor![image](https://user-images.githubusercontent.com/120377654/209957647-ff28f43c-4d12-464e-b879-6b4db7875844.png)|servo motor![image](https://user-images.githubusercontent.com/120377654/209958808-003cae24-cd95-4085-ae98-6ef616269e5a.png)|small ic engine![image](https://user-images.githubusercontent.com/120377654/209959502-a2f7cd39-6734-4bf0-a41b-52edb45ffd0b.png)|Dc motor![image](https://user-images.githubusercontent.com/120377654/209962637-0b7d72c0-0ce3-4caf-b87d-47c73a690f6f.png)
+|3.|Indication|LED light![image](https://user-images.githubusercontent.com/120377654/209961924-64c9a58d-cfb7-469b-a350-0ffc5e5dfed0.png)|Neon lamp![image](https://user-images.githubusercontent.com/120377654/209962033-8d37e344-74c4-4a2f-8508-db83dc94c7e9.png)|florocent light![image](https://user-images.githubusercontent.com/120377654/209962169-4a1ca378-d237-4587-8aca-b67e715436e8.png)
+
+
+
+
+
+
+
+
 
