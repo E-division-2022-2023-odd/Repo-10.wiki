@@ -16,7 +16,9 @@
 |10   |Should the model give any notification and how?|Yes,it must indicate after completion|Function|
 |11   |Do you want any restrictions for the model?|Avoid sharp edges for sake of children|obejective|
 |12   |What is the special quality of the model?|Automatic movement|Function|
-
+|13   |What kind of model it should be?|Interactive model|Function|
+|14   |How does the model start?|Model starts by switch or button|Function|
+|15   |What all controlls u need in the model?|Function
 
 
 
@@ -35,6 +37,4 @@ SI.NO | OBECTIVES
 </div><!--EndFragment-->
 </body>
 </html>
-|13   |What kind of model it should be?|Interactive model|Function|
-|14   |How does the model start?|Model starts by switch or button|Function|
-|15   |What all controlls u need in the model?|Function|
+
