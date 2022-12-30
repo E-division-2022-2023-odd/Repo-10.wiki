@@ -25,7 +25,7 @@
 
 3.3 FUNCTION TREE
 
-|Movemen|Indication|
+|Movement|Indication|
 |-------|----------|
 |Movement of thread|Indication after completion|
 |Movement of gears |
