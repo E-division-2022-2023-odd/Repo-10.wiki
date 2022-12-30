@@ -28,7 +28,7 @@
 |Movement|Indication|
 |-------|----------|
 |Movement of thread|Indication after completion|
-|Movement of gears |
+|Movement of gears |On-off system|
 |Dancing doll|
 |Stop the movement| 
 
