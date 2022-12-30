@@ -17,8 +17,8 @@ NEED STATEMENT : MUSTICAL AUTOMATA
 |11   |Do you want any restrictions for the model?|Avoid sharp edges for sake of children|obejective|
 |12   |What is the special quality of the model?|Automatic movement|Function|
 |13   |What kind of model it should be?|Interactive model|Function|
-|14   |How does the model start?|Model starts by switch or button|Function|
-|15   |What all controlls u need in the model?|Function
+|14   |How does the model start?|Model starts by switch and plug or button|Function|
+|15   |What all controlls you need in the model?|It should have speed and direction control|Fuction|
 
 
 
