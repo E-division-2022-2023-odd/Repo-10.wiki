@@ -1,4 +1,4 @@
-3.1 Establishing Functions
+## 3.1 Establishing Functions
 |Sr No|Functions|
 |-----|---------|
 |1.|Movement of gears|
@@ -13,7 +13,7 @@
 
 
 
-3.2 MORPHOLOGICAL CHART
+## 3.2 MORPHOLOGICAL CHART
 |SL NO|SUBFUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|-----------|------|------|------|------|
 |1.|Movement of gears|Bevel gear![image](https://user-images.githubusercontent.com/120377654/210030089-099daba8-2b43-47ab-90dd-d4da12d74478.png)|Chain drive![image](https://user-images.githubusercontent.com/120377654/209953208-a98677fb-ed76-4e5e-aaa0-e5ca3c308a25.png)|Ball screw![image](https://user-images.githubusercontent.com/120377654/209953499-73b579f9-e461-4d11-b229-e86519fdf69e.png)|Gear![image](https://user-images.githubusercontent.com/120377654/209954808-7166c691-5d00-47fa-9026-4dec054d8bb7.png)
