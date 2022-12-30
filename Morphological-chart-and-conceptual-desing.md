@@ -23,9 +23,14 @@
 |5.|Dancing dolles mechanism|Cam mechanism![image](https://user-images.githubusercontent.com/120377654/209969653-a00781a2-5484-451c-b269-ddf9ed7c7679.png)|Gear mechanism![image](https://user-images.githubusercontent.com/120377654/210028567-c690d34d-0ba1-4540-8872-c30320fd1213.png)|![image](https://user-images.githubusercontent.com/120377654/210028647-92092389-cba9-463c-83f7-c7b382a8e855.png)|![image](https://user-images.githubusercontent.com/120377654/210029236-1898b138-bdb8-4008-8b13-100b69ccbbbc.png) 
  |6.|On-off system|Button![image](https://user-images.githubusercontent.com/120378625/210041792-25b4f371-00d4-4470-b577-d523034801ed.png)|Swich and plug![image](https://user-images.githubusercontent.com/120378625/210042192-878ee684-b66b-4f69-868e-9963803d3d0a.png)
 
+3.3 FUNCTION TREE
 
-
-
+|Movemen|Indication|
+|-------|----------|
+|Movement of thread|Indication after completion|
+|Movement of gears |
+|Dancing doll|
+|Stop the movement| 
 
 
 
