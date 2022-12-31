@@ -59,7 +59,7 @@ SI.NO | CONSTRAINTS
 </div><!--EndFragment-->
 </body>
 </html>
-PROBLEM DEFINATION VERSION:2.2
+ PROBLEM DEFINATION VERSION:2.2
 
 Design an automata decorative model,user friendly ,portable,attractive,avoid sharp edges for the sake of children .Its dimensions must be 2ftx2ftx2ft and weigh below 1kg.the budget of the model is 2000 and the deadline to complete the model is 29th December 2022 .
 
