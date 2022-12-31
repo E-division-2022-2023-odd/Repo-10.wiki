@@ -8,12 +8,15 @@
 |5.|Indication after completion|
 |6.|Playing music|
 
+## 3.2 Function Tree                                                                                                                                                                                                
+
+![image](https://user-images.githubusercontent.com/120377654/210140411-2124b615-c2e7-44e7-8425-aed58f3bf164.png)
 
 
 
 
 
-## 3.2 MORPHOLOGICAL CHART
+## 3.3 MORPHOLOGICAL CHART
 |SL NO|SUBFUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|-----------|------|------|------|------|
 |1.|Movement of gears|Bevel gear![image](https://user-images.githubusercontent.com/120377654/210030089-099daba8-2b43-47ab-90dd-d4da12d74478.png)|Chain drive![image](https://user-images.githubusercontent.com/120377654/209953208-a98677fb-ed76-4e5e-aaa0-e5ca3c308a25.png)|Ball screw![image](https://user-images.githubusercontent.com/120377654/209953499-73b579f9-e461-4d11-b229-e86519fdf69e.png)|Gear![image](https://user-images.githubusercontent.com/120377654/209954808-7166c691-5d00-47fa-9026-4dec054d8bb7.png)
@@ -23,14 +26,7 @@
 |5.|Dancing dolles mechanism|Cam mechanism![image](https://user-images.githubusercontent.com/120377654/209969653-a00781a2-5484-451c-b269-ddf9ed7c7679.png)|Gear mechanism![image](https://user-images.githubusercontent.com/120377654/210028567-c690d34d-0ba1-4540-8872-c30320fd1213.png)|![image](https://user-images.githubusercontent.com/120377654/210028647-92092389-cba9-463c-83f7-c7b382a8e855.png)|![image](https://user-images.githubusercontent.com/120377654/210029236-1898b138-bdb8-4008-8b13-100b69ccbbbc.png) 
  |6.|On-off system|Button![image](https://user-images.githubusercontent.com/120378625/210041792-25b4f371-00d4-4470-b577-d523034801ed.png)|Swich and plug![image](https://user-images.githubusercontent.com/120378625/210042192-878ee684-b66b-4f69-868e-9963803d3d0a.png)
 
-3.3 FUNCTION TREE
 
-|Movement|Indication|
-|-------|----------|
-|Movement of thread|Indication after completion|
-|Movement of gears |On-off system|
-|Dancing doll|
-|Stop the movement| 
 
 
 
