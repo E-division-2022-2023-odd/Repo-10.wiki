@@ -65,6 +65,11 @@ total |   | 68 | 0 | 28 | 28
 
 
 ## 4.6 subsystem
+|slno.| Subsystem |
+|-----|-----------|
+|1.|User Input |
+|2.|Movement   |
+|3.|Direction  |
 
 
 
