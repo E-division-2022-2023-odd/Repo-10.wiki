@@ -47,6 +47,30 @@ total |   | 68 | 0 | 28 | 28
 | |Use of standarad parts|16|The parts to be replaced are easily avaliable|
 
 
+## 4.4 concept selection
+
+
+
+
+
+
+
+
+
+
+## 4.5 function clusturing
+
+
+
+
+
+## 4.6 subsystem
+
+
+
+
+
+
 
 
   
